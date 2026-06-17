@@ -1,0 +1,10 @@
+.pio/
+__pycache__/
+*.py[cod]
+*$py.class
+
+.vscode/*
+!.vscode/extensions.json
+
+.DS_Store
+Thumbs.db
